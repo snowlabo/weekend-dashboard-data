@@ -1,0 +1,1379 @@
+[
+  {
+    "id": "2026-12-26-science-robocon",
+    "name": "福岡市科学館ロボコン（観覧）",
+    "place": "福岡市科学館 6階サイエンスホール",
+    "area": "fukuoka",
+    "date": "2026-12-26",
+    "time": "10:00〜15:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://www.fukuokacity-kagakukan.jp:443/activity/pdf/timetable.pdf",
+    "info": "観覧無料・事前申込不要。小学生部門と未就学児も参加できるオープン部門あり"
+  },
+  {
+    "id": "2026-12-26-marine-world-winter",
+    "name": "真珠取り出し体験ワークショップ",
+    "place": "マリンワールド海の中道 2階センターガーデン",
+    "area": "fukuoka",
+    "date": "2026-12-26",
+    "time": "10:00〜16:30",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "indoor",
+    "url": "https://marine-world.jp/pick_up/%e5%86%ac%e3%81%ae%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e6%83%85%e5%a0%b1%e3%80%80%ef%bc%8812%e6%9c%88%ef%bd%9e%ef%bc%89/",
+    "info": "12/26は午後から。有料（参加費・対象年齢は公式ページで未確認）。取り出した真珠は持ち帰り可、アクセサリー加工は別料金"
+  },
+  {
+    "id": "2026-12-26-mofumofu-world",
+    "name": "かわいい！めずらしい！生きもの大集合！もふもふ ふれあいワールド",
+    "place": "BOSS E・ZO FUKUOKA 6Fイベントホール",
+    "area": "fukuoka",
+    "date": "2026-12-26",
+    "time": "10:00〜17:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://yokanavi.com/events/274567",
+    "info": "最終入場16:30。会期2026-12-19〜2027-01-11。動物とのふれあい。単体料金は未確認、ダイナソーミッションとのセット券あり"
+  },
+  {
+    "id": "2026-12-26-dinosaur-mission",
+    "name": "ダイナソーミッション！",
+    "place": "BOSS E・ZO FUKUOKA 4F 王貞治ベースボールミュージアム内",
+    "area": "fukuoka",
+    "date": "2026-12-26",
+    "time": "10:00〜19:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "indoor",
+    "url": "https://e-zofukuoka.com/news/event/2026102238054",
+    "info": "営業時間は公式イベントページで未確認のため要確認。会期2026-12-19〜2027-01-11。おとな1,800円／7〜15歳900円／3〜6歳500円／2歳以下無料。12歳以下は保護者同伴"
+  },
+  {
+    "id": "2026-12-26-nishi-library-storytime",
+    "name": "西図書館「土ようおはなし会」",
+    "place": "福岡市西図書館 児童室",
+    "area": "fukuoka",
+    "date": "2026-12-26",
+    "time": "15:00〜15:30",
+    "isIndoor": true,
+    "audiences": [
+      "preschool"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://toshokan.city.fukuoka.lg.jp/events/detail/2c3197a4-9fae-43db-997c-1cffda95cfc0/",
+    "info": "3〜5歳くらい対象。無料、事前申し込み不要"
+  },
+  {
+    "id": "2026-12-26-kobito-forest",
+    "name": "こびとづかん×アクロス福岡イルミネーション こびとの森2026",
+    "place": "アクロス福岡 ステップガーデン",
+    "area": "fukuoka",
+    "date": "2026-12-26",
+    "time": "18:00〜22:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "held",
+    "url": "https://led.minamihara.co.jp/acros-fukuoka-illumination/",
+    "info": "最終入場21:30。夜間屋外。大人（中学生以上）1,800円／小学生以下1,000円／2歳以下無料。雨天決行・荒天中止"
+  },
+  {
+    "id": "2026-12-26-pingu-exhibition",
+    "name": "特別展「可愛いだけじゃない！？ピングー展」",
+    "place": "福岡市科学館 3階企画展示室",
+    "area": "fukuoka",
+    "date": "2026-12-26",
+    "time": "9:30〜18:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://www.fukuokacity-kagakukan.jp/sp_exhibition/2026/07/pingu-ex.html",
+    "info": "最終入場17:30。一般1,800円／高校生1,000円／小・中学生600円／未就学児無料。再入場不可、チケットはプレイガイド等で購入"
+  },
+  {
+    "id": "2026-12-26-bakkashi-land",
+    "name": "ばっかしランド",
+    "place": "総合農事センター（花農丘公園）",
+    "area": "kitakyushu",
+    "date": "2026-12-26",
+    "time": "10:00〜15:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/goout.html",
+    "info": "こども忘年会、ワークショップ、縁日など。屋内外混在、一部有料・駐車場有料、荒天中止。予約要否・通常の雨天対応は未確認"
+  },
+  {
+    "id": "2026-12-26-oyako-yukigassen",
+    "name": "親子で雪合戦",
+    "place": "北九州市立子育てふれあい交流プラザ 元気のもり",
+    "area": "kitakyushu",
+    "date": "2026-12-26",
+    "time": "10:00〜16:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://www.kosodate-fureai.jp/event",
+    "info": "就学前児童と保護者対象。参加費無料だがプレイゾーン入場料が必要。当日直接来場"
+  },
+  {
+    "id": "2026-12-26-planetarium-uma",
+    "name": "プラネタリウム「おまえ うまそうだな」",
+    "place": "スペースLABO（北九州市科学館）",
+    "area": "kitakyushu",
+    "date": "2026-12-26",
+    "time": "10:30 / 12:00 / 16:30",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "indoor",
+    "url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/ward/yahatahigashi.html",
+    "info": "一般600円、中学・高校生300円、小学生200円、未就学児無料。事前予約で座席選択可、予約必須かは未確認"
+  },
+  {
+    "id": "2026-12-26-kids-day-concert",
+    "name": "キッズ・デー ミュージアムコンサート",
+    "place": "北九州市立美術館",
+    "area": "kitakyushu",
+    "date": "2026-12-26",
+    "time": "14:00〜15:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/event.html",
+    "info": "打楽器パフォーマンス。市政だよりでは料金記載なし。対象年齢の明示なし"
+  },
+  {
+    "id": "2026-12-26-inotabi-showa100",
+    "name": "秋の特別展「昭和100年 おもちゃと暮らしの大博覧会 タイムトラベル北九州」",
+    "place": "北九州市立いのちのたび博物館",
+    "area": "kitakyushu",
+    "date": "2026-12-26",
+    "time": "9:00〜17:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "indoor",
+    "url": "https://www.crossroadfukuoka.jp/event/17371",
+    "info": "入館16:30まで。会期2026-10-24〜2027-01-11（12/29〜1/1休館）。大人800円、高大生500円、小中生400円。未就学児料金・予約要否は未確認"
+  },
+  {
+    "id": "2026-12-26-tagawa-santa-fes",
+    "name": "たがわサンタ祭2026",
+    "place": "田川市石炭記念公園",
+    "area": "chikuho",
+    "date": "2026-12-26",
+    "time": "10:00〜15:30",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "cancelled",
+    "url": "https://www.instagram.com/p/DhJ5Yg6kyk4/",
+    "info": "入場無料。キッチンカー・出店、ステージ、15:30から菓子配布。飲食・一部遊びは有料、荒天時中止"
+  },
+  {
+    "id": "2026-12-26-litpla-sunsun-iizuka",
+    "name": "リトルプラネット×サンサンキッズTV みんなで！あそびパーティ2026",
+    "place": "リトルプラネット ゆめタウン飯塚",
+    "area": "chikuho",
+    "date": "2026-12-26",
+    "time": "10:00〜21:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://www.izumi.jp/tenpo/iizuka/news/20261101-612551",
+    "info": "年末年始の営業時間は要確認。屋内キッズテーマパーク、有料。入場時間指定の予約なし、混雑時は入場制限の場合あり"
+  },
+  {
+    "id": "2026-12-26-nogata-illumi",
+    "name": "のおがたイルミ2026～季節を超えて咲く光の大輪～",
+    "place": "須崎町公園・直方駅前公園・JR直方駅周辺（直方市）",
+    "area": "chikuho",
+    "date": "2026-12-26",
+    "time": "17:00〜24:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://www.city.nogata.fukuoka.jp/shisei/_1242/_2794/_13380.html",
+    "info": "2026-11-21〜2027-01-11。料金・予約要否・雨天対応の公式記載なし"
+  },
+  {
+    "id": "2026-12-26-iizuka-machinaka-illumi",
+    "name": "第15回まちなかイルミネーション大作戦",
+    "place": "飯塚市緑道公園・中心市街地周辺（飯塚市）",
+    "area": "chikuho",
+    "date": "2026-12-26",
+    "time": "17:00〜24:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://www.city.iizuka.lg.jp/site/machi/25050.html",
+    "info": "2026-11-21〜2027-01-15。料金・予約要否・雨天対応の公式記載なし"
+  },
+  {
+    "id": "2026-12-26-mitsuidera-kazaguruma",
+    "name": "三井寺（平等寺）風車トンネル",
+    "place": "三井寺（平等寺）（田川市）",
+    "area": "chikuho",
+    "date": "2026-12-26",
+    "time": "9:00〜17:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://www.crossroadfukuoka.jp/event/14729",
+    "info": "入場無料、約1万個の風車。しゃぼん玉タイムは雨天・強風時中止。予約要否は未確認"
+  },
+  {
+    "id": "2026-12-26-nogata-sekitan-sato",
+    "name": "企画展「佐藤慶太郎」",
+    "place": "直方市石炭記念館 別館",
+    "area": "chikuho",
+    "date": "2026-12-26",
+    "time": "9:00〜17:30",
+    "isIndoor": true,
+    "audiences": [
+      "elementary"
+    ],
+    "rainPolicy": "indoor",
+    "url": "https://prtimes.jp/main/html/rd/p/000000383.000090449.html",
+    "info": "入館17:00まで。一般100円、高大生50円、中学生以下無料。12/29〜1/3休館"
+  },
+  {
+    "id": "2026-12-26-litpla-sunsun-kurume",
+    "name": "リトルプラネット×サンサンキッズTV みんなで！あそびパーティ2026",
+    "place": "リトルプラネット ゆめタウン久留米",
+    "area": "kurume",
+    "date": "2026-12-26",
+    "time": "10:00〜20:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://litpla.com/event/sunsunkidstv/",
+    "info": "最終入場19:30、年末年始の営業時間は要確認。アトラクションは3歳以上推奨、1歳以下無料、小学生以下は保護者同伴。初回は1家族年会費600円、料金は公式店舗ページで要確認"
+  },
+  {
+    "id": "2026-12-26-strawberry-fruitelier",
+    "name": "いちご狩り（50分食べ放題）",
+    "place": "フルトリエ 中村果樹園（久留米市藤山町）",
+    "area": "kurume",
+    "date": "2026-12-26",
+    "time": "10:00・11:00・13:00・14:00・15:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "required",
+    "rainPolicy": "indoor",
+    "url": "https://fruitelier.jp/811/",
+    "info": "完全予約制、ハウス栽培で雨天でも可。料金・回時刻・年末年始営業は公式観光サイト掲載内容を二次確認のため要再確認"
+  },
+  {
+    "id": "2026-12-26-kids-concert",
+    "name": "ヴァイオリンとピアノとパーカッションによる0歳からのキッズコンサート",
+    "place": "石橋文化ホール",
+    "area": "kurume",
+    "date": "2026-12-26",
+    "time": "11:30開演",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "indoor",
+    "url": "https://www.ishibashi-bunka.jp/event/0saikidz2612/",
+    "info": "11:00開場、約50分。0歳から入場可。ファミリーチケット500円、一般800円、高校生以下無料。当日券販売あり"
+  },
+  {
+    "id": "2026-12-26-hikari-museum",
+    "name": "久留米イルミネーション 光のミュージアム2026",
+    "place": "石橋文化センター",
+    "area": "kurume",
+    "date": "2026-12-26",
+    "time": "18:00〜21:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://www.ishibashi-bunka.jp/illumination/",
+    "info": "入場20:30まで。大人1,000円、高校生以下500円、3歳以下無料。12/28〜1/2休み。雨天対応は公式記載なし"
+  },
+  {
+    "id": "2026-12-27-magatama-workshop",
+    "name": "定例教室「勾玉づくり教室」",
+    "place": "伊都国歴史博物館（糸島市）",
+    "area": "fukuoka",
+    "date": "2026-12-27",
+    "time": "10:00〜12:00／13:30〜15:00",
+    "isIndoor": true,
+    "audiences": [
+      "elementary"
+    ],
+    "reservation": "firstCome",
+    "rainPolicy": "indoor",
+    "url": "https://www.city.itoshima.lg.jp/m043/010/040/010/090/508/itohaku-magatama2026.html",
+    "info": "参加費350円、事前申し込み不要・当日先着順（午前午後各10人程度）。対象年齢の明記なし、汚れてもよい服装"
+  },
+  {
+    "id": "2026-12-27-marine-world-winter",
+    "name": "真珠取り出し体験ワークショップ",
+    "place": "マリンワールド海の中道 2階センターガーデン",
+    "area": "fukuoka",
+    "date": "2026-12-27",
+    "time": "10:00〜16:30",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "indoor",
+    "url": "https://marine-world.jp/pick_up/%e5%86%ac%e3%81%ae%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e6%83%85%e5%a0%b1%e3%80%80%ef%bc%8812%e6%9c%88%ef%bd%9e%ef%bc%89/",
+    "info": "有料（参加費・対象年齢は公式ページで未確認）。取り出した真珠は持ち帰り可、アクセサリー加工は別料金"
+  },
+  {
+    "id": "2026-12-27-mofumofu-world",
+    "name": "かわいい！めずらしい！生きもの大集合！もふもふ ふれあいワールド",
+    "place": "BOSS E・ZO FUKUOKA 6Fイベントホール",
+    "area": "fukuoka",
+    "date": "2026-12-27",
+    "time": "10:00〜17:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://yokanavi.com/events/274567",
+    "info": "最終入場16:30。会期2026-12-19〜2027-01-11。動物とのふれあい。単体料金は未確認、ダイナソーミッションとのセット券あり"
+  },
+  {
+    "id": "2026-12-27-dinosaur-mission",
+    "name": "ダイナソーミッション！",
+    "place": "BOSS E・ZO FUKUOKA 4F 王貞治ベースボールミュージアム内",
+    "area": "fukuoka",
+    "date": "2026-12-27",
+    "time": "10:00〜19:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "indoor",
+    "url": "https://e-zofukuoka.com/news/event/2026102238054",
+    "info": "営業時間は公式イベントページで未確認のため要確認。会期2026-12-19〜2027-01-11。おとな1,800円／7〜15歳900円／3〜6歳500円／2歳以下無料。12歳以下は保護者同伴"
+  },
+  {
+    "id": "2026-12-27-kobito-forest",
+    "name": "こびとづかん×アクロス福岡イルミネーション こびとの森2026",
+    "place": "アクロス福岡 ステップガーデン",
+    "area": "fukuoka",
+    "date": "2026-12-27",
+    "time": "18:00〜22:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "held",
+    "url": "https://led.minamihara.co.jp/acros-fukuoka-illumination/",
+    "info": "最終入場21:30。夜間屋外。大人（中学生以上）1,800円／小学生以下1,000円／2歳以下無料。雨天決行・荒天中止"
+  },
+  {
+    "id": "2026-12-27-pingu-exhibition",
+    "name": "特別展「可愛いだけじゃない！？ピングー展」",
+    "place": "福岡市科学館 3階企画展示室",
+    "area": "fukuoka",
+    "date": "2026-12-27",
+    "time": "9:30〜18:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://www.fukuokacity-kagakukan.jp/sp_exhibition/2026/07/pingu-ex.html",
+    "info": "最終入場17:30。一般1,800円／高校生1,000円／小・中学生600円／未就学児無料。再入場不可、チケットはプレイガイド等で購入"
+  },
+  {
+    "id": "2026-12-27-bakkashi-land",
+    "name": "ばっかしランド",
+    "place": "総合農事センター（花農丘公園）",
+    "area": "kitakyushu",
+    "date": "2026-12-27",
+    "time": "10:00〜15:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/goout.html",
+    "info": "こども忘年会、ワークショップ、縁日など。屋内外混在、一部有料・駐車場有料、荒天中止。予約要否・通常の雨天対応は未確認"
+  },
+  {
+    "id": "2026-12-27-oyako-yukigassen",
+    "name": "親子で雪合戦",
+    "place": "北九州市立子育てふれあい交流プラザ 元気のもり",
+    "area": "kitakyushu",
+    "date": "2026-12-27",
+    "time": "10:00〜16:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://www.kosodate-fureai.jp/event",
+    "info": "就学前児童と保護者対象。参加費無料だがプレイゾーン入場料が必要。当日直接来場"
+  },
+  {
+    "id": "2026-12-27-planetarium-uma",
+    "name": "プラネタリウム「おまえ うまそうだな」",
+    "place": "スペースLABO（北九州市科学館）",
+    "area": "kitakyushu",
+    "date": "2026-12-27",
+    "time": "10:30 / 12:00 / 16:30",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "indoor",
+    "url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/ward/yahatahigashi.html",
+    "info": "一般600円、中学・高校生300円、小学生200円、未就学児無料。事前予約で座席選択可、予約必須かは未確認"
+  },
+  {
+    "id": "2026-12-27-inotabi-showa100",
+    "name": "秋の特別展「昭和100年 おもちゃと暮らしの大博覧会 タイムトラベル北九州」",
+    "place": "北九州市立いのちのたび博物館",
+    "area": "kitakyushu",
+    "date": "2026-12-27",
+    "time": "9:00〜17:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "indoor",
+    "url": "https://www.crossroadfukuoka.jp/event/17371",
+    "info": "入館16:30まで。会期2026-10-24〜2027-01-11（12/29〜1/1休館）。大人800円、高大生500円、小中生400円。未就学児料金・予約要否は未確認"
+  },
+  {
+    "id": "2026-12-27-litpla-sunsun-iizuka",
+    "name": "リトルプラネット×サンサンキッズTV みんなで！あそびパーティ2026",
+    "place": "リトルプラネット ゆめタウン飯塚",
+    "area": "chikuho",
+    "date": "2026-12-27",
+    "time": "10:00〜21:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://www.izumi.jp/tenpo/iizuka/news/20261101-612551",
+    "info": "年末年始の営業時間は要確認。屋内キッズテーマパーク、有料。入場時間指定の予約なし、混雑時は入場制限の場合あり"
+  },
+  {
+    "id": "2026-12-27-nogata-illumi",
+    "name": "のおがたイルミ2026～季節を超えて咲く光の大輪～",
+    "place": "須崎町公園・直方駅前公園・JR直方駅周辺（直方市）",
+    "area": "chikuho",
+    "date": "2026-12-27",
+    "time": "17:00〜24:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://www.city.nogata.fukuoka.jp/shisei/_1242/_2794/_13380.html",
+    "info": "2026-11-21〜2027-01-11。料金・予約要否・雨天対応の公式記載なし"
+  },
+  {
+    "id": "2026-12-27-iizuka-machinaka-illumi",
+    "name": "第15回まちなかイルミネーション大作戦",
+    "place": "飯塚市緑道公園・中心市街地周辺（飯塚市）",
+    "area": "chikuho",
+    "date": "2026-12-27",
+    "time": "17:00〜24:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://www.city.iizuka.lg.jp/site/machi/25050.html",
+    "info": "2026-11-21〜2027-01-15。料金・予約要否・雨天対応の公式記載なし"
+  },
+  {
+    "id": "2026-12-27-mitsuidera-kazaguruma",
+    "name": "三井寺（平等寺）風車トンネル",
+    "place": "三井寺（平等寺）（田川市）",
+    "area": "chikuho",
+    "date": "2026-12-27",
+    "time": "9:00〜17:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://www.crossroadfukuoka.jp/event/14729",
+    "info": "入場無料、約1万個の風車。しゃぼん玉タイムは雨天・強風時中止。予約要否は未確認"
+  },
+  {
+    "id": "2026-12-27-nogata-sekitan-sato",
+    "name": "企画展「佐藤慶太郎」",
+    "place": "直方市石炭記念館 別館",
+    "area": "chikuho",
+    "date": "2026-12-27",
+    "time": "9:00〜17:30",
+    "isIndoor": true,
+    "audiences": [
+      "elementary"
+    ],
+    "rainPolicy": "indoor",
+    "url": "https://prtimes.jp/main/html/rd/p/000000383.000090449.html",
+    "info": "入館17:00まで。一般100円、高大生50円、中学生以下無料。12/29〜1/3休館"
+  },
+  {
+    "id": "2026-12-27-litpla-sunsun-kurume",
+    "name": "リトルプラネット×サンサンキッズTV みんなで！あそびパーティ2026",
+    "place": "リトルプラネット ゆめタウン久留米",
+    "area": "kurume",
+    "date": "2026-12-27",
+    "time": "10:00〜20:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://litpla.com/event/sunsunkidstv/",
+    "info": "最終入場19:30、年末年始の営業時間は要確認。アトラクションは3歳以上推奨、1歳以下無料、小学生以下は保護者同伴。初回は1家族年会費600円、料金は公式店舗ページで要確認"
+  },
+  {
+    "id": "2026-12-27-strawberry-fruitelier",
+    "name": "いちご狩り（50分食べ放題）",
+    "place": "フルトリエ 中村果樹園（久留米市藤山町）",
+    "area": "kurume",
+    "date": "2026-12-27",
+    "time": "10:00・11:00・13:00・14:00・15:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "required",
+    "rainPolicy": "indoor",
+    "url": "https://fruitelier.jp/811/",
+    "info": "完全予約制、ハウス栽培で雨天でも可。料金・回時刻・年末年始営業は公式観光サイト掲載内容を二次確認のため要再確認"
+  },
+  {
+    "id": "2026-12-27-sports-line-festa",
+    "name": "ベストアメニティpresents 久留米SPORTS LINEフェスタ2026",
+    "place": "久留米市野球場および中央公園",
+    "area": "kurume",
+    "date": "2026-12-27",
+    "time": "11:00〜17:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "indoor",
+    "url": "https://www.city.kurume.fukuoka.jp/1500soshiki/9127taiikusp/3010oshirase/2026-1202-1047-282.html",
+    "info": "入場無料。雨天時は久留米アリーナで開催。野球教室のみ要申込み・条件あり"
+  },
+  {
+    "id": "2026-12-27-koguma-ohanashikai",
+    "name": "こぐまちゃんおはなし会",
+    "place": "久留米市立中央図書館 1階児童室おはなしコーナー",
+    "area": "kurume",
+    "date": "2026-12-27",
+    "time": "11:00〜",
+    "isIndoor": true,
+    "audiences": [
+      "preschool"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://www.city.kurume.fukuoka.jp/1500soshiki/9128library/3010oshirase/2026-1020-1808-285.html",
+    "info": "20分程度。2歳・3歳と保護者対象。申込み不要"
+  },
+  {
+    "id": "2026-12-27-hikari-museum",
+    "name": "久留米イルミネーション 光のミュージアム2026",
+    "place": "石橋文化センター",
+    "area": "kurume",
+    "date": "2026-12-27",
+    "time": "18:00〜21:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://www.ishibashi-bunka.jp/illumination/",
+    "info": "入場20:30まで。大人1,000円、高校生以下500円、3歳以下無料。12/28〜1/2休み。雨天対応は公式記載なし"
+  },
+  {
+    "id": "2027-01-02-markis-newyear",
+    "name": "みんなで遊ぶ「懐かしのお正月」マークイズの三が日",
+    "place": "MARK IS 福岡ももち 1Fおおかいだんした ほか館内",
+    "area": "fukuoka",
+    "date": "2027-01-02",
+    "time": "10:00〜16:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://www.mec-markis.jp/fukuoka-momochi/event/detail.php?id=64369",
+    "info": "昔遊びブース・奉納絵馬づくりなど。公式ページ本文を直接確認できていないため料金等は要最終確認"
+  },
+  {
+    "id": "2027-01-02-marine-world-winter",
+    "name": "真珠取り出し体験ワークショップ",
+    "place": "マリンワールド海の中道 2階センターガーデン",
+    "area": "fukuoka",
+    "date": "2027-01-02",
+    "time": "10:00〜16:30",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "indoor",
+    "url": "https://marine-world.jp/pick_up/%e5%86%ac%e3%81%ae%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e6%83%85%e5%a0%b1%e3%80%80%ef%bc%8812%e6%9c%88%ef%bd%9e%ef%bc%89/",
+    "info": "有料（参加費・対象年齢は公式ページで未確認）。取り出した真珠は持ち帰り可、アクセサリー加工は別料金"
+  },
+  {
+    "id": "2027-01-02-mofumofu-world",
+    "name": "かわいい！めずらしい！生きもの大集合！もふもふ ふれあいワールド",
+    "place": "BOSS E・ZO FUKUOKA 6Fイベントホール",
+    "area": "fukuoka",
+    "date": "2027-01-02",
+    "time": "10:00〜17:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://yokanavi.com/events/274567",
+    "info": "最終入場16:30。会期2026-12-19〜2027-01-11。動物とのふれあい。単体料金は未確認、ダイナソーミッションとのセット券あり"
+  },
+  {
+    "id": "2027-01-02-dinosaur-mission",
+    "name": "ダイナソーミッション！",
+    "place": "BOSS E・ZO FUKUOKA 4F 王貞治ベースボールミュージアム内",
+    "area": "fukuoka",
+    "date": "2027-01-02",
+    "time": "10:00〜19:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "indoor",
+    "url": "https://e-zofukuoka.com/news/event/2026102238054",
+    "info": "営業時間は公式イベントページで未確認のため要確認。会期2026-12-19〜2027-01-11。おとな1,800円／7〜15歳900円／3〜6歳500円／2歳以下無料。12歳以下は保護者同伴。1/2・1/3は恐竜記念撮影11:30/13:00/15:00、各回先着30組・整理券、無料（要入場チケット）"
+  },
+  {
+    "id": "2027-01-02-kobito-forest",
+    "name": "こびとづかん×アクロス福岡イルミネーション こびとの森2026",
+    "place": "アクロス福岡 ステップガーデン",
+    "area": "fukuoka",
+    "date": "2027-01-02",
+    "time": "18:00〜22:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "held",
+    "url": "https://led.minamihara.co.jp/acros-fukuoka-illumination/",
+    "info": "最終入場21:30。夜間屋外。大人（中学生以上）1,800円／小学生以下1,000円／2歳以下無料。雨天決行・荒天中止"
+  },
+  {
+    "id": "2027-01-02-tomica-expo",
+    "name": "トミカ博 in FUKUOKA〜出動！まちをまもるパトロールカー〜",
+    "place": "みずほPayPayドーム福岡",
+    "area": "fukuoka",
+    "date": "2027-01-02",
+    "time": "9:00〜17:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "required",
+    "rainPolicy": "indoor",
+    "url": "https://tomicaexpo-fukuoka.softbankhawks.co.jp/",
+    "info": "最終入場16:30。入場日時指定制。大人（中学生以上）1,600円／子ども（3歳〜小学生）1,200円／2歳以下無料。小学生以下は保護者同伴、再入場不可"
+  },
+  {
+    "id": "2027-01-02-pingu-exhibition",
+    "name": "特別展「可愛いだけじゃない！？ピングー展」",
+    "place": "福岡市科学館 3階企画展示室",
+    "area": "fukuoka",
+    "date": "2027-01-02",
+    "time": "9:30〜18:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://www.fukuokacity-kagakukan.jp/sp_exhibition/2026/07/pingu-ex.html",
+    "info": "最終入場17:30。一般1,800円／高校生1,000円／小・中学生600円／未就学児無料。再入場不可、チケットはプレイガイド等で購入"
+  },
+  {
+    "id": "2027-01-02-zoo-newyear",
+    "name": "新春お年玉イベント／新春ZOOスポットガイド",
+    "place": "福岡市動植物園",
+    "area": "fukuoka",
+    "date": "2027-01-02",
+    "time": "9:00〜16:30",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "notRequired",
+    "url": "https://zoo.city.fukuoka.lg.jp/sp/news/detail/1707",
+    "info": "整理券配布9:00〜16:30、スポットガイド11:30〜／13:30〜。来園者に番号付き整理券を配布（先着順ではない）。天候等で変更・中止の場合あり。入園料はイベントページで未確認"
+  },
+  {
+    "id": "2027-01-02-greenpark-nazotoki",
+    "name": "新春！開運謎解きラリー！",
+    "place": "北九州市立響灘緑地グリーンパーク",
+    "area": "kitakyushu",
+    "date": "2027-01-02",
+    "time": "10:00〜14:30",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "held",
+    "url": "https://www.crossroadfukuoka.jp/event/17477",
+    "info": "解答用紙配布10:00〜13:00。参加無料、入園料無料。13:00までの来園が必要。雨天決行・荒天中止。予約要否は未確認"
+  },
+  {
+    "id": "2027-01-02-itozu-newyear",
+    "name": "到津の森のお正月",
+    "place": "到津の森公園",
+    "area": "kitakyushu",
+    "date": "2027-01-02",
+    "time": "10:00〜17:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://www.crossroadfukuoka.jp/event/16886",
+    "info": "記念撮影、正月遊び、小学生以下対象じゃんけん大会、先着200名プレゼントなど。入園料大人800円、4歳〜小学生100円。予約要否・雨天対応は未確認"
+  },
+  {
+    "id": "2027-01-02-mojiko-karuta",
+    "name": "【門司港レトロ】新春かるた大会",
+    "place": "関門海峡ミュージアム 1F多目的ホール",
+    "area": "kitakyushu",
+    "date": "2027-01-02",
+    "time": "14:00〜15:15",
+    "isIndoor": true,
+    "audiences": [
+      "elementary"
+    ],
+    "reservation": "firstCome",
+    "rainPolicy": "indoor",
+    "url": "https://www.crossroadfukuoka.jp/event/17458",
+    "info": "エントリー13:45まで。各日先着24名、参加費100円。対象年齢の明示なし"
+  },
+  {
+    "id": "2027-01-02-inotabi-showa100",
+    "name": "秋の特別展「昭和100年 おもちゃと暮らしの大博覧会 タイムトラベル北九州」",
+    "place": "北九州市立いのちのたび博物館",
+    "area": "kitakyushu",
+    "date": "2027-01-02",
+    "time": "9:00〜17:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "indoor",
+    "url": "https://www.crossroadfukuoka.jp/event/17371",
+    "info": "入館16:30まで。会期2026-10-24〜2027-01-11（12/29〜1/1休館）。大人800円、高大生500円、小中生400円。未就学児料金・予約要否は未確認"
+  },
+  {
+    "id": "2027-01-02-planetarium-uma",
+    "name": "プラネタリウム「おまえ うまそうだな」",
+    "place": "スペースLABO（北九州市科学館）",
+    "area": "kitakyushu",
+    "date": "2027-01-02",
+    "time": "時刻未確認",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "indoor",
+    "url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/ward/yahatahigashi.html",
+    "info": "開始時刻は公式1月スケジュールで要確認。一般600円、中学・高校生300円、小学生200円、未就学児無料。事前予約で座席選択可、予約必須かは未確認"
+  },
+  {
+    "id": "2027-01-02-litpla-sunsun-iizuka",
+    "name": "リトルプラネット×サンサンキッズTV みんなで！あそびパーティ2026",
+    "place": "リトルプラネット ゆめタウン飯塚",
+    "area": "chikuho",
+    "date": "2027-01-02",
+    "time": "10:00〜21:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://www.izumi.jp/tenpo/iizuka/news/20261101-612551",
+    "info": "年末年始の営業時間は要確認。屋内キッズテーマパーク、有料。入場時間指定の予約なし、混雑時は入場制限の場合あり"
+  },
+  {
+    "id": "2027-01-02-seisuiji-taketoro",
+    "name": "清水寺 竹灯籠",
+    "place": "清水寺（宮若市）",
+    "area": "chikuho",
+    "date": "2027-01-02",
+    "time": "17:00〜21:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://www.crossroadfukuoka.jp/event/10894",
+    "info": "2026-12-29〜2027-01-02限定。料金・予約要否・雨天対応の公式記載なし"
+  },
+  {
+    "id": "2027-01-02-nogata-illumi",
+    "name": "のおがたイルミ2026～季節を超えて咲く光の大輪～",
+    "place": "須崎町公園・直方駅前公園・JR直方駅周辺（直方市）",
+    "area": "chikuho",
+    "date": "2027-01-02",
+    "time": "17:00〜24:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://www.city.nogata.fukuoka.jp/shisei/_1242/_2794/_13380.html",
+    "info": "2026-11-21〜2027-01-11。料金・予約要否・雨天対応の公式記載なし"
+  },
+  {
+    "id": "2027-01-02-iizuka-machinaka-illumi",
+    "name": "第15回まちなかイルミネーション大作戦",
+    "place": "飯塚市緑道公園・中心市街地周辺（飯塚市）",
+    "area": "chikuho",
+    "date": "2027-01-02",
+    "time": "17:00〜24:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://www.city.iizuka.lg.jp/site/machi/25050.html",
+    "info": "2026-11-21〜2027-01-15。料金・予約要否・雨天対応の公式記載なし"
+  },
+  {
+    "id": "2027-01-02-mitsuidera-kazaguruma",
+    "name": "三井寺（平等寺）風車トンネル",
+    "place": "三井寺（平等寺）（田川市）",
+    "area": "chikuho",
+    "date": "2027-01-02",
+    "time": "9:00〜17:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://www.crossroadfukuoka.jp/event/14729",
+    "info": "入場無料、約1万個の風車。しゃぼん玉タイムは雨天・強風時中止。予約要否は未確認"
+  },
+  {
+    "id": "2027-01-02-litpla-sunsun-kurume",
+    "name": "リトルプラネット×サンサンキッズTV みんなで！あそびパーティ2026",
+    "place": "リトルプラネット ゆめタウン久留米",
+    "area": "kurume",
+    "date": "2027-01-02",
+    "time": "10:00〜20:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://litpla.com/event/sunsunkidstv/",
+    "info": "最終入場19:30、年末年始の営業時間は要確認。アトラクションは3歳以上推奨、1歳以下無料、小学生以下は保護者同伴。初回は1家族年会費600円、料金は公式店舗ページで要確認"
+  },
+  {
+    "id": "2027-01-02-strawberry-fruitelier",
+    "name": "いちご狩り（50分食べ放題）",
+    "place": "フルトリエ 中村果樹園（久留米市藤山町）",
+    "area": "kurume",
+    "date": "2027-01-02",
+    "time": "10:00・11:00・13:00・14:00・15:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "required",
+    "rainPolicy": "indoor",
+    "url": "https://fruitelier.jp/811/",
+    "info": "完全予約制、ハウス栽培で雨天でも可。料金・回時刻・年末年始営業は公式観光サイト掲載内容を二次確認のため要再確認"
+  },
+  {
+    "id": "2027-01-02-hotomeki",
+    "name": "第22回くるめ光の祭典 ほとめきファンタジー",
+    "place": "明治通り・西鉄久留米駅前東口広場",
+    "area": "kurume",
+    "date": "2027-01-02",
+    "time": "17:00〜24:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://www.city.kurume.fukuoka.jp/1090sangyou/2020shoukougyou/3040kasseika/2025-1111-0842-74.html",
+    "info": "観覧無料（県公式観光サイトで確認）。予約要否・雨天対応は公式記載なし"
+  },
+  {
+    "id": "2027-01-02-shinshun-buffet",
+    "name": "2027年 新春バイキング＆本マグロ解体ショー",
+    "place": "ホテルマリターレ創世 久留米",
+    "area": "kurume",
+    "date": "2027-01-02",
+    "time": "ランチ12:00〜14:30、ディナー17:30〜20:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "required",
+    "rainPolicy": "indoor",
+    "url": "https://www.hotelsousei.jp/kurume/event/4986/",
+    "info": "完全予約制、各回150名限定。大人8,000円、小学生3,500円、幼児（3歳以上）1,750円、3歳未満無料。公式ページ時点で1/2ランチ完売"
+  },
+  {
+    "id": "2027-01-03-markis-newyear",
+    "name": "みんなで遊ぶ「懐かしのお正月」マークイズの三が日",
+    "place": "MARK IS 福岡ももち 1Fおおかいだんした ほか館内",
+    "area": "fukuoka",
+    "date": "2027-01-03",
+    "time": "10:00〜16:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://www.mec-markis.jp/fukuoka-momochi/event/detail.php?id=64369",
+    "info": "昔遊びブース・奉納絵馬づくりなど。公式ページ本文を直接確認できていないため料金等は要最終確認"
+  },
+  {
+    "id": "2027-01-03-marine-world-winter",
+    "name": "真珠取り出し体験ワークショップ",
+    "place": "マリンワールド海の中道 2階センターガーデン",
+    "area": "fukuoka",
+    "date": "2027-01-03",
+    "time": "10:00〜16:30",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "indoor",
+    "url": "https://marine-world.jp/pick_up/%e5%86%ac%e3%81%ae%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e6%83%85%e5%a0%b1%e3%80%80%ef%bc%8812%e6%9c%88%ef%bd%9e%ef%bc%89/",
+    "info": "有料（参加費・対象年齢は公式ページで未確認）。取り出した真珠は持ち帰り可、アクセサリー加工は別料金"
+  },
+  {
+    "id": "2027-01-03-mofumofu-world",
+    "name": "かわいい！めずらしい！生きもの大集合！もふもふ ふれあいワールド",
+    "place": "BOSS E・ZO FUKUOKA 6Fイベントホール",
+    "area": "fukuoka",
+    "date": "2027-01-03",
+    "time": "10:00〜17:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://yokanavi.com/events/274567",
+    "info": "最終入場16:30。会期2026-12-19〜2027-01-11。動物とのふれあい。単体料金は未確認、ダイナソーミッションとのセット券あり"
+  },
+  {
+    "id": "2027-01-03-dinosaur-mission",
+    "name": "ダイナソーミッション！",
+    "place": "BOSS E・ZO FUKUOKA 4F 王貞治ベースボールミュージアム内",
+    "area": "fukuoka",
+    "date": "2027-01-03",
+    "time": "10:00〜19:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "indoor",
+    "url": "https://e-zofukuoka.com/news/event/2026102238054",
+    "info": "営業時間は公式イベントページで未確認のため要確認。会期2026-12-19〜2027-01-11。おとな1,800円／7〜15歳900円／3〜6歳500円／2歳以下無料。12歳以下は保護者同伴。1/2・1/3は恐竜記念撮影11:30/13:00/15:00、各回先着30組・整理券、無料（要入場チケット）"
+  },
+  {
+    "id": "2027-01-03-zoo-spot-guide",
+    "name": "ZOOスポットガイド",
+    "place": "福岡市動植物園",
+    "area": "fukuoka",
+    "date": "2027-01-03",
+    "time": "11:30〜／13:30〜",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://zoo.city.fukuoka.lg.jp/sp/news/detail/1707",
+    "info": "天候等で変更・中止の場合あり。入園料はイベントページで未確認"
+  },
+  {
+    "id": "2027-01-03-kobito-forest",
+    "name": "こびとづかん×アクロス福岡イルミネーション こびとの森2026",
+    "place": "アクロス福岡 ステップガーデン",
+    "area": "fukuoka",
+    "date": "2027-01-03",
+    "time": "18:00〜22:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "held",
+    "url": "https://led.minamihara.co.jp/acros-fukuoka-illumination/",
+    "info": "最終入場21:30。夜間屋外。大人（中学生以上）1,800円／小学生以下1,000円／2歳以下無料。雨天決行・荒天中止"
+  },
+  {
+    "id": "2027-01-03-tomica-expo",
+    "name": "トミカ博 in FUKUOKA〜出動！まちをまもるパトロールカー〜",
+    "place": "みずほPayPayドーム福岡",
+    "area": "fukuoka",
+    "date": "2027-01-03",
+    "time": "9:00〜17:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "required",
+    "rainPolicy": "indoor",
+    "url": "https://tomicaexpo-fukuoka.softbankhawks.co.jp/",
+    "info": "最終入場16:30。入場日時指定制。大人（中学生以上）1,600円／子ども（3歳〜小学生）1,200円／2歳以下無料。小学生以下は保護者同伴、再入場不可"
+  },
+  {
+    "id": "2027-01-03-pingu-exhibition",
+    "name": "特別展「可愛いだけじゃない！？ピングー展」",
+    "place": "福岡市科学館 3階企画展示室",
+    "area": "fukuoka",
+    "date": "2027-01-03",
+    "time": "9:30〜18:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://www.fukuokacity-kagakukan.jp/sp_exhibition/2026/07/pingu-ex.html",
+    "info": "最終入場17:30。一般1,800円／高校生1,000円／小・中学生600円／未就学児無料。再入場不可、チケットはプレイガイド等で購入"
+  },
+  {
+    "id": "2027-01-03-greenpark-nazotoki",
+    "name": "新春！開運謎解きラリー！",
+    "place": "北九州市立響灘緑地グリーンパーク",
+    "area": "kitakyushu",
+    "date": "2027-01-03",
+    "time": "10:00〜14:30",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "held",
+    "url": "https://www.crossroadfukuoka.jp/event/17477",
+    "info": "解答用紙配布10:00〜13:00。参加無料、入園料無料。13:00までの来園が必要。雨天決行・荒天中止。予約要否は未確認"
+  },
+  {
+    "id": "2027-01-03-itozu-newyear",
+    "name": "到津の森のお正月",
+    "place": "到津の森公園",
+    "area": "kitakyushu",
+    "date": "2027-01-03",
+    "time": "10:00〜17:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://www.crossroadfukuoka.jp/event/16886",
+    "info": "記念撮影、正月遊び、小学生以下対象じゃんけん大会、先着200名プレゼントなど。入園料大人800円、4歳〜小学生100円。予約要否・雨天対応は未確認"
+  },
+  {
+    "id": "2027-01-03-mojiko-karuta",
+    "name": "【門司港レトロ】新春かるた大会",
+    "place": "関門海峡ミュージアム 1F多目的ホール",
+    "area": "kitakyushu",
+    "date": "2027-01-03",
+    "time": "14:00〜15:15",
+    "isIndoor": true,
+    "audiences": [
+      "elementary"
+    ],
+    "reservation": "firstCome",
+    "rainPolicy": "indoor",
+    "url": "https://www.crossroadfukuoka.jp/event/17458",
+    "info": "エントリー13:45まで。各日先着24名、参加費100円。対象年齢の明示なし"
+  },
+  {
+    "id": "2027-01-03-inotabi-showa100",
+    "name": "秋の特別展「昭和100年 おもちゃと暮らしの大博覧会 タイムトラベル北九州」",
+    "place": "北九州市立いのちのたび博物館",
+    "area": "kitakyushu",
+    "date": "2027-01-03",
+    "time": "9:00〜17:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "indoor",
+    "url": "https://www.crossroadfukuoka.jp/event/17371",
+    "info": "入館16:30まで。会期2026-10-24〜2027-01-11（12/29〜1/1休館）。大人800円、高大生500円、小中生400円。未就学児料金・予約要否は未確認"
+  },
+  {
+    "id": "2027-01-03-planetarium-uma",
+    "name": "プラネタリウム「おまえ うまそうだな」",
+    "place": "スペースLABO（北九州市科学館）",
+    "area": "kitakyushu",
+    "date": "2027-01-03",
+    "time": "時刻未確認",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "rainPolicy": "indoor",
+    "url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/ward/yahatahigashi.html",
+    "info": "開始時刻は公式1月スケジュールで要確認。一般600円、中学・高校生300円、小学生200円、未就学児無料。事前予約で座席選択可、予約必須かは未確認"
+  },
+  {
+    "id": "2027-01-03-litpla-sunsun-iizuka",
+    "name": "リトルプラネット×サンサンキッズTV みんなで！あそびパーティ2026",
+    "place": "リトルプラネット ゆめタウン飯塚",
+    "area": "chikuho",
+    "date": "2027-01-03",
+    "time": "10:00〜21:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://www.izumi.jp/tenpo/iizuka/news/20261101-612551",
+    "info": "年末年始の営業時間は要確認。屋内キッズテーマパーク、有料。入場時間指定の予約なし、混雑時は入場制限の場合あり"
+  },
+  {
+    "id": "2027-01-03-nogata-illumi",
+    "name": "のおがたイルミ2026～季節を超えて咲く光の大輪～",
+    "place": "須崎町公園・直方駅前公園・JR直方駅周辺（直方市）",
+    "area": "chikuho",
+    "date": "2027-01-03",
+    "time": "17:00〜24:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://www.city.nogata.fukuoka.jp/shisei/_1242/_2794/_13380.html",
+    "info": "2026-11-21〜2027-01-11。料金・予約要否・雨天対応の公式記載なし"
+  },
+  {
+    "id": "2027-01-03-iizuka-machinaka-illumi",
+    "name": "第15回まちなかイルミネーション大作戦",
+    "place": "飯塚市緑道公園・中心市街地周辺（飯塚市）",
+    "area": "chikuho",
+    "date": "2027-01-03",
+    "time": "17:00〜24:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://www.city.iizuka.lg.jp/site/machi/25050.html",
+    "info": "2026-11-21〜2027-01-15。料金・予約要否・雨天対応の公式記載なし"
+  },
+  {
+    "id": "2027-01-03-mitsuidera-kazaguruma",
+    "name": "三井寺（平等寺）風車トンネル",
+    "place": "三井寺（平等寺）（田川市）",
+    "area": "chikuho",
+    "date": "2027-01-03",
+    "time": "9:00〜17:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://www.crossroadfukuoka.jp/event/14729",
+    "info": "入場無料、約1万個の風車。しゃぼん玉タイムは雨天・強風時中止。予約要否は未確認"
+  },
+  {
+    "id": "2027-01-03-ito-denemon-newyear",
+    "name": "【旧伊藤伝右衛門邸】新春特別無料開館",
+    "place": "旧伊藤伝右衛門邸（飯塚市）",
+    "area": "chikuho",
+    "date": "2027-01-03",
+    "time": "9:30〜17:00",
+    "isIndoor": true,
+    "audiences": [
+      "elementary"
+    ],
+    "url": "https://www.crossroadfukuoka.jp/event/16880",
+    "info": "最終入館16:30。1/3のみ無料開館。庭園は屋外。予約要否・雨天対応は未確認"
+  },
+  {
+    "id": "2027-01-03-litpla-sunsun-kurume",
+    "name": "リトルプラネット×サンサンキッズTV みんなで！あそびパーティ2026",
+    "place": "リトルプラネット ゆめタウン久留米",
+    "area": "kurume",
+    "date": "2027-01-03",
+    "time": "10:00〜20:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "notRequired",
+    "rainPolicy": "indoor",
+    "url": "https://litpla.com/event/sunsunkidstv/",
+    "info": "最終入場19:30、年末年始の営業時間は要確認。アトラクションは3歳以上推奨、1歳以下無料、小学生以下は保護者同伴。初回は1家族年会費600円、料金は公式店舗ページで要確認"
+  },
+  {
+    "id": "2027-01-03-strawberry-fruitelier",
+    "name": "いちご狩り（50分食べ放題）",
+    "place": "フルトリエ 中村果樹園（久留米市藤山町）",
+    "area": "kurume",
+    "date": "2027-01-03",
+    "time": "10:00・11:00・13:00・14:00・15:00",
+    "isIndoor": true,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "reservation": "required",
+    "rainPolicy": "indoor",
+    "url": "https://fruitelier.jp/811/",
+    "info": "完全予約制、ハウス栽培で雨天でも可。料金・回時刻・年末年始営業は公式観光サイト掲載内容を二次確認のため要再確認"
+  },
+  {
+    "id": "2027-01-03-hotomeki",
+    "name": "第22回くるめ光の祭典 ほとめきファンタジー",
+    "place": "明治通り・西鉄久留米駅前東口広場",
+    "area": "kurume",
+    "date": "2027-01-03",
+    "time": "17:00〜24:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://www.city.kurume.fukuoka.jp/1090sangyou/2020shoukougyou/3040kasseika/2025-1111-0842-74.html",
+    "info": "観覧無料（県公式観光サイトで確認）。予約要否・雨天対応は公式記載なし"
+  },
+  {
+    "id": "2027-01-03-hikari-museum",
+    "name": "久留米イルミネーション 光のミュージアム2026",
+    "place": "石橋文化センター",
+    "area": "kurume",
+    "date": "2027-01-03",
+    "time": "18:00〜21:00",
+    "isIndoor": false,
+    "audiences": [
+      "preschool",
+      "elementary"
+    ],
+    "url": "https://www.ishibashi-bunka.jp/illumination/",
+    "info": "入場20:30まで。大人1,000円、高校生以下500円、3歳以下無料。12/28〜1/2休み。雨天対応は公式記載なし"
+  }
+]
